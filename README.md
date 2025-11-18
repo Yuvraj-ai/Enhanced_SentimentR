@@ -1,4 +1,4 @@
-# Enhanced SentimentR v2.0.0
+# Enhanced SentimentR v2.0.0.1
 
 ## 🎭 Advanced Sentiment Analysis with Gemini Integration
 
